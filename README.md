@@ -6,7 +6,7 @@
 This project uses deep learning to automatically classify galaxy morphologies from telescope images using the Galaxy Zoo dataset. It leverages a LeViT (Vision Transformer + Convolutional) architecture implemented in PyTorch and Hugging Face Transformers.
 
 ## Repository Contents
-* **galaxy-zoo-with-levit (4).ipynb** — The complete Jupyter Notebook containing data preprocessing, model training, evaluation, and inference visualization.
+* **Galaxy-Morphology-App-main.zip** — The complete Jupyter Notebook containing data preprocessing, model training, evaluation, and inference visualization.
 
 ## How to Run This Project
 
