@@ -1,0 +1,31 @@
+# AstroVision Advanced — Dependencies
+# Install with: pip install -r requirements.txt
+
+# App framework
+streamlit
+
+# Zoobot — galaxy morphology model (PyTorch version)
+zoobot[pytorch]
+
+# Dataset loading (same author as Zoobot, needed for training)
+galaxy-datasets
+
+# HDF5 file reading (Galaxy10 DECals is distributed as .h5)
+h5py
+
+# Image handling
+Pillow
+
+# Google Gemini (Research Assistant module)
+google-generativeai
+
+# PDF text extraction
+PyPDF2
+
+# Core ML
+torch
+torchvision
+lightning
+
+# Numerics
+numpy

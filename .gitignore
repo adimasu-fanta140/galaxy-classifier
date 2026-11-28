@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# Dataset — 2.5GB, too large for GitHub
+data/
+
+# Trained model weights
+model/
+
+# PyTorch Lightning auto-generated logs
+model/lightning_logs/
+*.yaml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+.agents/
+
+# OS files
+.DS_Store
+Thumbs.db
